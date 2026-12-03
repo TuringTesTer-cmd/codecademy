@@ -186,15 +186,16 @@
     <script src="js/i18n.js"></script>
     <!-- Seasonal snow: profile hero only -->
     <style>
-        body[data-page="profile"] .jumbotron { position: relative; }
-        .profile-snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 2; border-radius: inherit; }
+        body[data-page="profile"] .am-home-hero { position: relative; }
+        .profile-snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; border-radius: inherit; }
+        .am-home-hero .am-home-copy { z-index: 2; }
         .profile-snow span { position: absolute; top: -1.5em; color: white; text-shadow: 0 0 4px #64748b; line-height: 1; animation: profile-snowfall linear infinite; }
         @keyframes profile-snowfall { to { transform: translate3d(var(--drift), var(--fall), 0) rotate(180deg); } }
         @media (prefers-reduced-motion: reduce) { .profile-snow { display: none; } }
     </style>
     <script>
-        (() => {
-            const hero = document.querySelector('body[data-page="profile"] .jumbotron');
+        window.addEventListener("DOMContentLoaded", () => {
+            const hero = document.querySelector('body[data-page="profile"] .am-home-hero');
             if (!hero || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
             const layer = document.createElement('div');
             layer.className = 'profile-snow';
@@ -216,7 +217,7 @@
             const resize = () => layer.style.setProperty('--fall', (hero.clientHeight + 40) + 'px');
             resize();
             window.addEventListener('resize', resize, { passive: true });
-        })();
+        }, { once: true });
     </script>
 </body>
 
