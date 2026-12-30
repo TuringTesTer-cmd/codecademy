@@ -71,6 +71,13 @@ window.siteTranslations = {
       "Formación básica aplicada posteriormente al desarrollo y mantenimiento de esta página web.": "Basic training later applied to the development and maintenance of this website."
     },
     "experience": {
+      "EOI Valladolid – Conservatorio de Música de Valladolid": "Valladolid Official Language School – Valladolid Conservatory of Music",
+      "Profesor de Italiano (interino)": "Italian Language Teacher (Interim)",
+      "10/2026 – Actualidad": "10/2026 – Present",
+      "Docencia de italiano general (nivel A1) e italiano aplicado al canto en Enseñanzas Profesionales de Música.": "Teaching general Italian (A1 level) and Italian for singers in professional music education.",
+      "Programación didáctica, seguimiento y evaluación del alumnado.": "Lesson planning, student progress monitoring and assessment.",
+      "Desarrollo de materiales didácticos multimedia, contenidos interactivos y recursos de aprendizaje mediante inteligencia artificial.": "Development of multimedia teaching materials, interactive content and AI-assisted learning resources.",
+      "Logotipo de la EOI y del Conservatorio de Música de Valladolid": "Valladolid Official Language School and Conservatory of Music logo",
       "Experiencia profesional | Andrea Miggiano": "Professional Experience | Andrea Miggiano",
       "Experiencia profesional": "Professional Experience",
       "Makro Paper - Campus": "Makro Paper - Campus",
